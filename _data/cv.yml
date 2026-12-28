@@ -1,5 +1,27 @@
 # Each section shows in this order. Remove a section you do not need.
-#
+
+- section: Education
+  items:
+    - when: 2025–present
+      what: PhD in Industrial and Systems Engineering
+      where: University of Southern California
+      detail: Advised by Karthyek Murthy.
+    - when: 2023–2025
+      what: Master by Research in Engineering Systems and Design
+      where: Singapore University of Technology and Design
+      detail: Thesis on asymmetric dependence between extreme events, advised by Bikramjit Das.
+    - when: 2017–2020
+      what: Bachelor of Engineering Systems and Design
+      where: Singapore University of Technology and Design
+      detail: SM2 Scholarship. Computer science exchange at Aalto University, Finland (2019), and summer session at the University of California, Berkeley (2018).
+
+- section: Experience
+  items:
+    - when: May–Aug 2019
+      what: SecDevOps Intern
+      where: Singtel, Singapore
+      detail: Moved an internal CI/CD pipeline to Jenkins and built front-end components in React.
+
 # To add an entry, copy this example and remove the "# " at the start of each line:
 
 # - section: Experience
