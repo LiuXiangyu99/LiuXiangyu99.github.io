@@ -13,13 +13,15 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="wrap top">
-  {% if page.url == "/" %}<h1 class="name">{{ site.title }}</h1>{% else %}<a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>{% endif %}
-  <nav aria-label="Main">
+  {% if page.url == "/" %}<h1 class="name{% unless site.data.profile.statement and site.data.profile.statement != "" %} large{% endunless %}">{{ site.title }}</h1>{% else %}<a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>{% endif %}
+  {% capture nav %}
     {% include nav.html url="/publications/" text="Publications" show=site.data.publications %}
     {% include nav.html url="/projects/" text="Projects" show=site.data.projects %}
     {% include nav.html url="/blog/" text="Blog" show=site.posts %}
     {% include nav.html url="/cv/" text="CV" show=site.data.cv %}
-  </nav>
+  {% endcapture %}
+  {% assign nav = nav | strip %}
+  {% if nav != "" %}<nav aria-label="Main">{{ nav }}</nav>{% endif %}
 </header>
 <main id="main" class="wrap">
 {{ content }}

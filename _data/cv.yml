@@ -1,27 +1,30 @@
 # Each section shows in this order. Remove a section you do not need.
-- section: Experience
-  items:
-    - when: Start to end
-      what: Job title
-      where: Company or lab, city
-      detail: What you were responsible for, and what changed because of your work.
+#
+# To add an entry, copy this example and remove the "# " at the start of each line:
 
-- section: Education
-  items:
-    - when: Start to end
-      what: Degree and subject
-      where: University, city
-      detail: Thesis title, advisor or honours, if you want to list them.
-
-- section: Awards
-  items:
-    - when: Year
-      what: Name of the award
-      where: Who gave it
-
-- section: Skills
-  items:
-    - when: Languages
-      what: The languages you speak, and how well
-    - when: Tools
-      what: The software and programming languages you use most
+# - section: Experience
+#   items:
+#     - when: Start to end
+#       what: Job title
+#       where: Company or lab, city
+#       detail: What you were responsible for, and what changed because of your work.
+#
+# - section: Education
+#   items:
+#     - when: Start to end
+#       what: Degree and subject
+#       where: University, city
+#       detail: Thesis title, advisor or honours, if you want to list them.
+#
+# - section: Awards
+#   items:
+#     - when: Year
+#       what: Name of the award
+#       where: Who gave it
+#
+# - section: Skills
+#   items:
+#     - when: Languages
+#       what: The languages you speak, and how well
+#     - when: Tools
+#       what: The software and programming languages you use most

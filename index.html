@@ -2,12 +2,14 @@
 layout: default
 ---
 {%- assign p = site.data.profile -%}
-<p class="statement">{{ p.statement | escape }}</p>
+{% if p.statement and p.statement != "" %}<p class="statement">{{ p.statement | escape }}</p>{% endif %}
 
+{% if p.about and p.about != "" %}
 <section class="row intro">
   <div class="side">{% if p.photo and p.photo != "" %}<img src="{{ p.photo | relative_url }}" alt="Portrait of {{ site.title | escape }}" width="144" height="144">{% endif %}</div>
   <div class="prose">{{ p.about | markdownify }}</div>
 </section>
+{% endif %}
 
 {% if site.data.news.size > 0 %}
 <section>

@@ -1,15 +1,18 @@
 # Leave a value empty ("") and it disappears from the site.
 
 # The large sentence at the top of the home page.
-statement: One sentence that says who you are and what you work on.
+# Example: One sentence that says who you are and what you work on.
+statement: ""
 
 # The paragraphs below it. Markdown works here.
-about: |
-  Start with where you study or work, and what you do there.
-
-  Then the questions or problems you care about, in words a stranger would follow.
-
-  End with what you want to hear about: collaborations, job openings, or just a good conversation.
+# Example:
+# about: |
+#   Start with where you study or work, and what you do there.
+#
+#   Then the questions or problems you care about, in words a stranger would follow.
+#
+#   End with what you want to hear about: collaborations, job openings, or just a good conversation.
+about: ""
 
 # Optional photo, e.g. /assets/files/photo.jpg
 photo: ""

@@ -1,3 +1,6 @@
-# Newest first. Delete every entry to hide the section.
-- date: Month Year
-  text: A new paper, job, talk or release. Links like [this one](https://liuxiangyu99.github.io) work.
+# Newest first. With no entries, the section is hidden.
+#
+# To add an entry, copy this example and remove the "# " at the start of each line:
+
+# - date: Month Year
+#   text: A new paper, job, talk or release. Links like [this one](https://liuxiangyu99.github.io) work.

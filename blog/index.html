@@ -2,4 +2,4 @@
 title: Blog
 permalink: /blog/
 ---
-{% for it in site.posts %}{% include post.html item=it %}{% endfor %}
+{% for it in site.posts %}{% include post.html item=it %}{% else %}<p>Nothing here yet.</p>{% endfor %}

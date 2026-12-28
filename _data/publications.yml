@@ -1,23 +1,26 @@
-# Newest first. Delete every entry to hide the section.
+# Newest first. With no entries, the section is hidden.
 # Your own name (the "title" in _config.yml) is shown in bold.
 # Set selected: true to also show a paper on the home page.
 # Optional: pdf, doi, code, bibtex.
-- title: Title of your first paper
-  authors: Xiangyu Liu, Second Author, Third Author
-  venue: Journal or conference
-  year: Year
-  selected: true
-  pdf: ""
-  doi: ""
-  code: ""
-  bibtex: |
-    @article{key,
-      title  = {Title of your first paper},
-      author = {Liu, Xiangyu and Author, Second and Author, Third}
-    }
+#
+# To add an entry, copy this example and remove the "# " at the start of each line:
 
-- title: Title of an earlier paper
-  authors: First Author, Xiangyu Liu
-  venue: Journal or conference
-  year: Year
-  selected: true
+# - title: Title of your first paper
+#   authors: Xiangyu Liu, Second Author, Third Author
+#   venue: Journal or conference
+#   year: Year
+#   selected: true
+#   pdf: ""
+#   doi: ""
+#   code: ""
+#   bibtex: |
+#     @article{key,
+#       title  = {Title of your first paper},
+#       author = {Liu, Xiangyu and Author, Second and Author, Third}
+#     }
+#
+# - title: Title of an earlier paper
+#   authors: First Author, Xiangyu Liu
+#   venue: Journal or conference
+#   year: Year
+#   selected: true

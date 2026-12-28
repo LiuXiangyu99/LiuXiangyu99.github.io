@@ -1,6 +1,7 @@
 ---
 title: How to write a post
-summary: A sample post that shows the formatting you can use. Delete it when you publish your own.
+summary: A sample post that shows the formatting you can use.
+published: false
 ---
 
 Every post is one text file in the `_posts` folder. The file name sets the date and the address: `2026-12-28-how-to-write-a-post.md` becomes `/blog/2026/how-to-write-a-post/`.

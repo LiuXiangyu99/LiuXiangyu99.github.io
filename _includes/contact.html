@@ -5,5 +5,5 @@
   {% if p.scholar and p.scholar != "" %}<li><a href="{{ p.scholar }}">Google Scholar</a></li>{% endif %}
   {% if p.orcid and p.orcid != "" %}<li><a href="{{ p.orcid }}">ORCID</a></li>{% endif %}
   {% if p.linkedin and p.linkedin != "" %}<li><a href="{{ p.linkedin }}">LinkedIn</a></li>{% endif %}
-  <li><a href="{{ '/feed.xml' | relative_url }}">RSS</a></li>
+  {% if site.posts.size > 0 %}<li><a href="{{ '/feed.xml' | relative_url }}">RSS</a></li>{% endif %}
 </ul>

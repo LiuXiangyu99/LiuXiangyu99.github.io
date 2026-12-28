@@ -15,7 +15,7 @@
 | 照片、PDF 简历 | 放进 `assets/files/`，再到 `_data/profile.yml` 填路径 |
 | 字体、颜色、间距 | `assets/css/site.css` |
 
-`news`、`publications`、`projects`、`cv` 这几个文件，把条目全部删掉、只写 `[]`，对应的栏目就会从网站上消失。
+`news`、`publications`、`projects`、`cv` 这几个文件里现在只有注释掉的示例，所以对应的栏目不显示。复制示例，去掉每行开头的 `# `，填上内容，栏目就会自动出现。大标题和自我介绍留空（`""`）时也不显示。
 
 如果文字里有英文冒号加空格（`: `），要用双引号把整段文字括起来，例如 `title: "Part one: the start"`。
 
@@ -32,7 +32,7 @@ summary: One line for the list of posts.
 正文用 Markdown 写。
 ```
 
-`_posts/2026-12-28-how-to-write-a-post.md` 是格式示例，发布自己的文章后可以删掉。
+`_posts/2026-12-28-how-to-write-a-post.md` 是格式示例，开头写了 `published: false`，所以不会出现在网站上。
 
 ## 在自己电脑上预览（可选）
 

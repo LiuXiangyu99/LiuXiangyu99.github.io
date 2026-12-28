@@ -2,4 +2,4 @@
 title: Publications
 permalink: /publications/
 ---
-{% for it in site.data.publications %}{% include publication.html item=it %}{% endfor %}
+{% for it in site.data.publications %}{% include publication.html item=it %}{% else %}<p>Nothing here yet.</p>{% endfor %}

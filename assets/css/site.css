@@ -63,11 +63,13 @@ img { max-width: 100%; height: auto; }
 /* Header and footer */
 .top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .25rem 2rem; padding-block: 1.75rem; }
 .name { font-size: 1.25rem; font-weight: 600; line-height: 1.4; color: var(--ink); text-decoration: none; }
+.name.large { font-size: clamp(2.5rem, 8vw, 4rem); font-weight: 500; line-height: 1.1; letter-spacing: -.015em; margin-top: clamp(2rem, 10vh, 7rem); }
 nav { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
 nav a { padding-block: .5rem; text-decoration: none; }
 nav a:hover { text-decoration: underline; }
 nav [aria-current] { color: var(--ink); text-decoration: underline; }
 footer { margin-top: 5rem; padding-block: 1.5rem 3rem; }
+main:not(:has(*)) + footer { margin-top: 0; padding-top: 0; }
 
 /* The page's one grid: dates on the left, text on the right */
 .row { display: grid; grid-template-columns: var(--side) minmax(0, 1fr); column-gap: var(--gap); }
