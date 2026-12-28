@@ -13,7 +13,12 @@
     - when: 2017–2020
       what: Bachelor of Engineering Systems and Design
       where: Singapore University of Technology and Design
-      detail: SM2 Scholarship. Computer science exchange at Aalto University, Finland (2019), and summer session at the University of California, Berkeley (2018).
+      detail: | # an empty line starts a new line on the page
+        SM2 Scholarship.
+
+        Computer science exchange at Aalto University, Finland (2019).
+
+        Summer session at the University of California, Berkeley (2018).
 
 - section: Experience
   items:
