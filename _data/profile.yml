@@ -2,7 +2,7 @@
 
 # The large sentence at the top of the home page.
 # Example: One sentence that says who you are and what you work on.
-statement: I am a PhD student at USC working on applied probability, operations research and optimization.
+statement: PhD student at USC.
 
 # The paragraphs below it. Markdown works here.
 # Example:
@@ -13,7 +13,7 @@ statement: I am a PhD student at USC working on applied probability, operations 
 #
 #   End with what you want to hear about: collaborations, job openings, or just a good conversation.
 about: |
-  I am in the [Daniel J. Epstein Department of Industrial and Systems Engineering](https://ise.usc.edu/) at the University of Southern California, advised by [Karthyek Murthy](https://sites.google.com/site/karthyekswebpage).
+  I am in the [Daniel J. Epstein Department of Industrial and Systems Engineering](https://ise.usc.edu/) at the University of Southern California, advised by [Karthyek Murthy](https://sites.google.com/site/karthyekswebpage). I work on applied probability, operations research and optimization.
 
   My recent work with Bikramjit Das introduces a rank-based way to measure how extreme values of one variable influence another. That influence need not be equally strong in both directions.
 
