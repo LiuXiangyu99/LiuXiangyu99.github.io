@@ -25,7 +25,6 @@
     - when: May–Aug 2019
       what: SecDevOps Intern
       where: Singtel, Singapore
-      detail: Moved an internal CI/CD pipeline to Jenkins and built front-end components in React.
 
 # To add an entry, copy this example and remove the "# " at the start of each line:
 
