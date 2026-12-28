@@ -23,9 +23,9 @@ layout: default
 {% assign pubs = site.data.publications | where: "selected", true %}
 {% if pubs.size > 0 %}
 <section>
-  <h2>Selected publications</h2>
+  <h2>{% if pubs.size < site.data.publications.size %}Selected publications{% else %}Publications{% endif %}</h2>
   {% for it in pubs %}{% include publication.html item=it %}{% endfor %}
-  <p class="more"><a href="{{ '/publications/' | relative_url }}">All publications</a></p>
+  {% if pubs.size < site.data.publications.size %}<p class="more"><a href="{{ '/publications/' | relative_url }}">All publications</a></p>{% endif %}
 </section>
 {% endif %}
 
@@ -34,7 +34,7 @@ layout: default
 <section>
   <h2>Projects</h2>
   {% for it in projects %}{% include project.html item=it %}{% endfor %}
-  <p class="more"><a href="{{ '/projects/' | relative_url }}">All projects</a></p>
+  {% if projects.size < site.data.projects.size %}<p class="more"><a href="{{ '/projects/' | relative_url }}">All projects</a></p>{% endif %}
 </section>
 {% endif %}
 

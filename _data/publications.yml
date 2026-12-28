@@ -1,8 +1,24 @@
 # Newest first. With no entries, the section is hidden.
 # Your own name (the "title" in _config.yml) is shown in bold.
 # Set selected: true to also show a paper on the home page.
-# Optional: pdf, doi, code, bibtex.
-#
+# Optional: arxiv (the number only, in quotes), pdf, doi, code, bibtex.
+
+- title: Measuring Extreme Tail Association
+  authors: Bikramjit Das, Xiangyu Liu
+  venue: arXiv preprint
+  year: 2026
+  selected: true
+  arxiv: "2603.13614"
+  pdf: https://arxiv.org/pdf/2603.13614
+  bibtex: |
+    @misc{das2026measuring,
+      title         = {Measuring Extreme Tail Association},
+      author        = {Das, Bikramjit and Liu, Xiangyu},
+      year          = {2026},
+      eprint        = {2603.13614},
+      archivePrefix = {arXiv}
+    }
+
 # To add an entry, copy this example and remove the "# " at the start of each line:
 
 # - title: Title of your first paper

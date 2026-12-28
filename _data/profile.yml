@@ -2,7 +2,7 @@
 
 # The large sentence at the top of the home page.
 # Example: One sentence that says who you are and what you work on.
-statement: ""
+statement: Applied probability, operations research and optimization at USC.
 
 # The paragraphs below it. Markdown works here.
 # Example:
@@ -20,7 +20,7 @@ photo: ""
 # Public contact details. Anything here is visible to everyone.
 email: ""
 github: https://github.com/LiuXiangyu99
-scholar: ""
+scholar: https://scholar.google.com/citations?user=Vz09xJEAAAAJ
 orcid: ""
 linkedin: ""
 

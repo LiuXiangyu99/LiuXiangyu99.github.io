@@ -7,6 +7,7 @@
     <p>{{ it.authors | escape | replace: site.title, me }}</p>
     <p><em>{{ it.venue | escape }}</em></p>
     <ul class="links">
+      {% if it.arxiv and it.arxiv != "" %}<li><a href="https://arxiv.org/abs/{{ it.arxiv }}">arXiv</a></li>{% endif %}
       {% if it.pdf and it.pdf != "" %}<li><a href="{{ it.pdf | relative_url }}">PDF</a></li>{% endif %}
       {% if it.doi and it.doi != "" %}<li><a href="https://doi.org/{{ it.doi | remove: 'https://doi.org/' }}">DOI</a></li>{% endif %}
       {% if it.code and it.code != "" %}<li><a href="{{ it.code }}">Code</a></li>{% endif %}
