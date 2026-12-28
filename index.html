@@ -1,0 +1,45 @@
+---
+layout: default
+---
+{%- assign p = site.data.profile -%}
+<p class="statement">{{ p.statement | escape }}</p>
+
+<section class="row intro">
+  <div class="side">{% if p.photo and p.photo != "" %}<img src="{{ p.photo | relative_url }}" alt="Portrait of {{ site.title | escape }}" width="144" height="144">{% endif %}</div>
+  <div class="prose">{{ p.about | markdownify }}</div>
+</section>
+
+{% if site.data.news.size > 0 %}
+<section>
+  <h2>News</h2>
+  {% for n in site.data.news limit: 5 %}
+  <article class="row"><p class="side">{{ n.date }}</p><div>{{ n.text | markdownify }}</div></article>
+  {% endfor %}
+</section>
+{% endif %}
+
+{% assign pubs = site.data.publications | where: "selected", true %}
+{% if pubs.size > 0 %}
+<section>
+  <h2>Selected publications</h2>
+  {% for it in pubs %}{% include publication.html item=it %}{% endfor %}
+  <p class="more"><a href="{{ '/publications/' | relative_url }}">All publications</a></p>
+</section>
+{% endif %}
+
+{% assign projects = site.data.projects | where: "selected", true %}
+{% if projects.size > 0 %}
+<section>
+  <h2>Projects</h2>
+  {% for it in projects %}{% include project.html item=it %}{% endfor %}
+  <p class="more"><a href="{{ '/projects/' | relative_url }}">All projects</a></p>
+</section>
+{% endif %}
+
+{% if site.posts.size > 0 %}
+<section>
+  <h2>Writing</h2>
+  {% for it in site.posts limit: 3 %}{% include post.html item=it %}{% endfor %}
+  <p class="more"><a href="{{ '/blog/' | relative_url }}">All posts</a></p>
+</section>
+{% endif %}

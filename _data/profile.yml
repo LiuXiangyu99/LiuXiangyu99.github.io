@@ -1,0 +1,25 @@
+# Leave a value empty ("") and it disappears from the site.
+
+# The large sentence at the top of the home page.
+statement: One sentence that says who you are and what you work on.
+
+# The paragraphs below it. Markdown works here.
+about: |
+  Start with where you study or work, and what you do there.
+
+  Then the questions or problems you care about, in words a stranger would follow.
+
+  End with what you want to hear about: collaborations, job openings, or just a good conversation.
+
+# Optional photo, e.g. /assets/files/photo.jpg
+photo: ""
+
+# Public contact details. Anything here is visible to everyone.
+email: ""
+github: https://github.com/LiuXiangyu99
+scholar: ""
+orcid: ""
+linkedin: ""
+
+# Optional PDF, e.g. /assets/files/cv.pdf
+cv_pdf: ""

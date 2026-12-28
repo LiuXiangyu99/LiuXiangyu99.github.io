@@ -1,0 +1,9 @@
+{%- assign p = site.data.profile -%}
+<ul class="links">
+  {% if p.email and p.email != "" %}<li><a href="mailto:{{ p.email }}">{{ p.email }}</a></li>{% endif %}
+  {% if p.github and p.github != "" %}<li><a href="{{ p.github }}">GitHub</a></li>{% endif %}
+  {% if p.scholar and p.scholar != "" %}<li><a href="{{ p.scholar }}">Google Scholar</a></li>{% endif %}
+  {% if p.orcid and p.orcid != "" %}<li><a href="{{ p.orcid }}">ORCID</a></li>{% endif %}
+  {% if p.linkedin and p.linkedin != "" %}<li><a href="{{ p.linkedin }}">LinkedIn</a></li>{% endif %}
+  <li><a href="{{ '/feed.xml' | relative_url }}">RSS</a></li>
+</ul>

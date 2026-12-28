@@ -1,0 +1,16 @@
+{%- assign it = include.item -%}
+{%- capture me -%}<strong>{{ site.title | escape }}</strong>{%- endcapture -%}
+<article class="row">
+  <p class="side">{{ it.year }}</p>
+  <div>
+    <h3>{{ it.title | escape }}</h3>
+    <p>{{ it.authors | escape | replace: site.title, me }}</p>
+    <p><em>{{ it.venue | escape }}</em></p>
+    <ul class="links">
+      {% if it.pdf and it.pdf != "" %}<li><a href="{{ it.pdf | relative_url }}">PDF</a></li>{% endif %}
+      {% if it.doi and it.doi != "" %}<li><a href="https://doi.org/{{ it.doi | remove: 'https://doi.org/' }}">DOI</a></li>{% endif %}
+      {% if it.code and it.code != "" %}<li><a href="{{ it.code }}">Code</a></li>{% endif %}
+    </ul>
+    {% if it.bibtex and it.bibtex != "" %}<details><summary>BibTeX</summary><pre><code>{{ it.bibtex | escape }}</code></pre></details>{% endif %}
+  </div>
+</article>

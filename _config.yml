@@ -1,0 +1,29 @@
+# Site-wide settings. Personal details live in _data/profile.yml.
+title: Xiangyu Liu
+description: Research, projects and writing by Xiangyu Liu.
+url: https://liuxiangyu99.github.io
+baseurl: ""
+lang: en
+
+permalink: /blog/:year/:title/
+future: true # a post dated "today" in your time zone still shows up right away
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+feed:
+  path: feed.xml
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "", type: pages }
+    values: { layout: page }
+
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]

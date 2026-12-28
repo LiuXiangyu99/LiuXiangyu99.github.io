@@ -1,0 +1,3 @@
+{%- if include.show and include.show.size > 0 -%}
+<a href="{{ include.url | relative_url }}"{% if page.url == include.url %} aria-current="page"{% elsif page.url contains include.url %} aria-current="true"{% endif %}>{{ include.text }}</a>
+{%- endif -%}

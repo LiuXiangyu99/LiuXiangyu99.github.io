@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<link rel="preload" href="{{ '/assets/fonts/newsreader.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+<link rel="icon" href="{{ '/assets/icon.svg' | relative_url }}" type="image/svg+xml">
+{% seo %}
+{% feed_meta %}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top">
+  {% if page.url == "/" %}<h1 class="name">{{ site.title }}</h1>{% else %}<a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>{% endif %}
+  <nav aria-label="Main">
+    {% include nav.html url="/publications/" text="Publications" show=site.data.publications %}
+    {% include nav.html url="/projects/" text="Projects" show=site.data.projects %}
+    {% include nav.html url="/blog/" text="Blog" show=site.posts %}
+    {% include nav.html url="/cv/" text="CV" show=site.data.cv %}
+  </nav>
+</header>
+<main id="main" class="wrap">
+{{ content }}
+</main>
+<footer class="wrap">
+  {% include contact.html %}
+</footer>
+</body>
+</html>

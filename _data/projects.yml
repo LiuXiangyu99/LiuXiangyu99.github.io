@@ -1,0 +1,16 @@
+# Best first. Delete every entry to hide the section.
+# Set selected: true to also show a project on the home page.
+# Optional: link, code, tools.
+- name: Name of your best project
+  when: Year
+  summary: What it does, who it is for, and the result you are proudest of. Two sentences are enough.
+  tools: Tools you used
+  selected: true
+  link: ""
+  code: https://github.com/LiuXiangyu99
+
+- name: Name of another project
+  when: Year
+  summary: The problem you had, and what you built to solve it.
+  tools: Tools you used
+  selected: true

@@ -1,0 +1,20 @@
+---
+title: CV
+permalink: /cv/
+---
+{% if site.data.profile.cv_pdf and site.data.profile.cv_pdf != "" %}<p><a href="{{ site.data.profile.cv_pdf | relative_url }}">Download as PDF</a></p>{% endif %}
+{% for s in site.data.cv %}
+<section>
+  <h2>{{ s.section }}</h2>
+  {% for i in s.items %}
+  <article class="row">
+    <p class="side">{{ i.when }}</p>
+    <div>
+      {% if i.where or i.detail %}<h3>{{ i.what | escape }}</h3>{% else %}<p>{{ i.what | escape }}</p>{% endif %}
+      {% if i.where %}<p>{{ i.where | escape }}</p>{% endif %}
+      {% if i.detail %}<div class="quiet">{{ i.detail | markdownify }}</div>{% endif %}
+    </div>
+  </article>
+  {% endfor %}
+</section>
+{% endfor %}

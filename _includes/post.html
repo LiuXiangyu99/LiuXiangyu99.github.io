@@ -1,0 +1,7 @@
+<article class="row">
+  <p class="side"><time datetime="{{ include.item.date | date_to_xmlschema }}">{{ include.item.date | date: "%-d %b %Y" }}</time></p>
+  <div>
+    <h3><a href="{{ include.item.url | relative_url }}">{{ include.item.title | escape }}</a></h3>
+    {% if include.item.summary %}<p>{{ include.item.summary | escape }}</p>{% endif %}
+  </div>
+</article>

@@ -1,0 +1,10 @@
+{%- assign it = include.item -%}
+<article class="row">
+  <p class="side">{{ it.when }}</p>
+  <div>
+    <h3>{% if it.link and it.link != "" %}<a href="{{ it.link }}">{{ it.name | escape }}</a>{% else %}{{ it.name | escape }}{% endif %}</h3>
+    {{ it.summary | markdownify }}
+    {% if it.tools and it.tools != "" %}<p class="quiet">{{ it.tools | escape }}</p>{% endif %}
+    {% if it.code and it.code != "" %}<ul class="links"><li><a href="{{ it.code }}">Code</a></li></ul>{% endif %}
+  </div>
+</article>
